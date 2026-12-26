@@ -1,17 +1,35 @@
 import React from "react";
-import { VscGithubAlt } from "react-icons/vsc";
-import { PiLinkedinLogoThin } from "react-icons/pi";
-import Link from "next/link";
 
-const Footer = () => {
+const Footer = ({
+  dictionary,
+}: {
+  dictionary: { rights: string; location: string };
+}) => {
+  const year = new Date().getFullYear();
   return (
-    <footer className="text-rebel-black snap-end flex items-center justify-center pb-2">
-      <Link href="https://github.com/oarthurcandido/" target="_blank">
-        <VscGithubAlt className="p-1 hover:border border-slate-600 rounded-md hover:bg-slate-200 dark:hover:bg-slate-800 text-6xl" />
-      </Link>
-      <Link href="https://www.linkedin.com/in/arthurcandido/" target="_blank">
-        <PiLinkedinLogoThin className=" hover:border border-slate-600 rounded-md hover:bg-slate-200 dark:hover:bg-slate-800 text-6xl  " />
-      </Link>
+    <footer className="mx-auto flex w-full max-w-[1120px] flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-8 text-[13px] text-ink-faint sm:px-8 lg:px-12">
+      <p>
+        © {year} Arthur Candido. {dictionary.rights}
+      </p>
+      <p>{dictionary.location}</p>
+      <p className="flex items-center gap-1">
+        <a
+          href="https://github.com/oArthurCandido"
+          target="_blank"
+          rel="noreferrer"
+          className="flex min-h-11 items-center px-2 font-semibold text-ink-soft hover:text-accent"
+        >
+          GitHub
+        </a>
+        <a
+          href="https://www.linkedin.com/in/arthurcandido/"
+          target="_blank"
+          rel="noreferrer"
+          className="flex min-h-11 items-center px-2 font-semibold text-ink-soft hover:text-accent"
+        >
+          LinkedIn
+        </a>
+      </p>
     </footer>
   );
 };

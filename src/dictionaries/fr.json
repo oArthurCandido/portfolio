@@ -1,24 +1,102 @@
 {
-    "top-nav": {
-      "contact": "Contact",
-      "projects": "Projets",
-      "webDeveloper": "Développeur web",
-      "aboutMe": "Je développe des expériences numériques qui connectent les marques et les personnes, les produits et les utilisateurs, les besoins et les opportunités. Contactez-moi pour construire ensemble votre projet!"
-    },
-    "projects":{
-      "description": "Description",
-      "repositoryLink": "Lien du repository",
-      "liveDemo": "Démo en ligne"
-    },
-    "contact":{
-      "sendMeAMessage": "Envoyez-moi un messag",
-      "callToAction": "Vous avez besoin d'un développeur web, vous avez une question ou vous voulez juste dire bonjour ? Envoyez-moi un message et je vous répondrai dans les plus brefs délais",
-      "CV": "Cursus en PDF",
-      "CV_PATH": "/curriculum-arthur-candido-eng-2025.pdf",
-      "copiedToClipboard": "Email copié dans le presse-papier!"
-    },
-    "metadata":{
-      "title": "Arthur Candido Développeur Web",
-      "description": "Portfolio d'Arthur Candido, développeur web Frontend."
-    }
+  "nav": {
+    "case": "Étude de cas",
+    "projects": "Projets",
+    "about": "À propos",
+    "contact": "Contact",
+    "language": "Langue",
+    "theme": "Basculer le thème clair/sombre"
+  },
+  "hero": {
+    "kicker": "Développeur fullstack — React · Next.js · Node · TypeScript",
+    "titleA": "Arthur Candido construit le web que ",
+    "titleEm": "les équipes peuvent livrer",
+    "titleB": ".",
+    "sub": "Après 12 ans dans le e-commerce, je suis devenu développeur. Aujourd'hui, chez GFT Technologies, je travaille sur l'architecture micro-frontends d'un service bancaire utilisé par cinq équipes.",
+    "ctaCase": "Lire l'étude de cas",
+    "ctaCv": "CV (PDF)",
+    "meta": [
+      "Taubaté, São Paulo, Brésil",
+      "Télétravail",
+      "Portugais / English",
+      "GFT Technologies depuis 2025"
+    ]
+  },
+  "case": {
+    "label": "Étude de cas principale",
+    "title": "Du monolithe qui bloquait deux équipes aux micro-frontends qui en ont libéré cinq.",
+    "body": "Un shell d'orchestration, un design system partagé et un core gérant authentification, permissions et audit — pour que chaque équipe livre sa fonctionnalité sans demander la permission. Client bancaire, non nommé.",
+    "layers": [
+      {
+        "name": "Shell",
+        "desc": "orchestration et composition par routes"
+      },
+      {
+        "name": "Design system",
+        "desc": "composants visuels partagés"
+      },
+      {
+        "name": "Core",
+        "desc": "HTTP, permissions, audit et utilitaires"
+      }
+    ],
+    "stats": [
+      {
+        "value": "20 jours",
+        "label": "pour qu'une équipe sans expérience frontend livre sa première fonctionnalité bancaire"
+      },
+      {
+        "value": "5 équipes",
+        "label": "intégrées en plug-and-play"
+      },
+      {
+        "value": "0",
+        "label": "déploiement bloqué par l'équipe voisine"
+      }
+    ]
+  },
+  "projects": {
+    "label": "Projets sélectionnés",
+    "visit": "Visiter",
+    "repository": "Dépôt",
+    "demo": "Démo en ligne",
+    "items": [
+      {
+        "title": "Data Health",
+        "desc": "Mon produit en production — santé, entraînement et nutrition dans une PWA offline-first, multi-utilisateur, avec photos chiffrées de bout en bout.",
+        "stack": "Next.js · Supabase · TypeScript"
+      },
+      {
+        "title": "Débis Candido",
+        "desc": "Site d'une voix off professionnelle pensé comme une expérience d'écoute : démos en un geste, CMS, SEO et performance.",
+        "stack": "Astro · React · Sanity CMS"
+      },
+      {
+        "title": "NexToDo",
+        "desc": "Application fullstack personnelle, du modèle de données au déploiement — le projet d'étude devenu ma référence d'architecture.",
+        "stack": "Next.js · Prisma · Tailwind CSS"
+      }
+    ]
+  },
+  "about": {
+    "label": "À propos",
+    "title": "Le métier avant le code.",
+    "body1": "J'ai passé plus de 12 ans dans le e-commerce — gestion de boutique en ligne, mise en place d'ERP et de CRM — avant de devenir développeur. C'est ce parcours qui me fait construire des logiciels en pensant aux opérations, pas seulement aux écrans.",
+    "body2": "Aujourd'hui, je suis développeur frontend chez GFT Technologies, avec une activité fullstack en React, Next.js, Node et TypeScript. Diplômé en technologies de l'information à l'Univesp (2022–2025)."
+  },
+  "contact": {
+    "title": "On discute ?",
+    "body": "Une proposition, une question ou juste un bonjour — je réponds personnellement.",
+    "whatsapp": "M'écrire sur WhatsApp",
+    "cv": "CV (PDF)",
+    "cvPath": "/curriculum-arthur-candido-eng-2025.pdf"
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "location": "Taubaté, São Paulo, Brésil"
+  },
+  "metadata": {
+    "title": "Arthur Candido — Développeur fullstack",
+    "description": "Arthur Candido, développeur fullstack (React, Next.js, Node, TypeScript) chez GFT Technologies. Micro-frontends bancaires, produits personnels et sites clients."
   }
+}

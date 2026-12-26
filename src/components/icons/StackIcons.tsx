@@ -8,7 +8,7 @@ import {
   SiGithub,
   SiGit,
   SiHtml5,
-  SiCss3,
+  SiCss,
   SiPython,
   SiJavascript,
   SiTypescript,
@@ -39,11 +39,11 @@ export const stackIcons: StackIconsInterface = {
 
   html: SiHtml5,
 
-  css: SiCss3,
+  css: SiCss,
   
   html5: SiHtml5,
 
-  css3: SiCss3,
+  css3: SiCss,
 
   python: SiPython,
 
